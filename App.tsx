@@ -107,7 +107,7 @@ const styles = StyleSheet.create({
     borderColor: GRIS_CLARO,
     backgroundColor: FONDO_CUADRO_TEXTO,
     paddingHorizontal: 16,
-    paddingVertical: 3,
+    paddingVertical: 14,
     borderRadius: 10,
     marginBottom: 16,
   },
